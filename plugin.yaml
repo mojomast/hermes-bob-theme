@@ -1,0 +1,11 @@
+name: bob-living-room
+version: "1.0.0"
+description: "A cartoon living-room shell for Hermes Desktop: bookshelf sidebar, speech-balloon chat, desk composer, clickable room objects and a helper dog."
+author: "Kyle Durepos"
+manifest_version: 1
+kind: standalone
+requires_hermes: ">=1.1.2"
+provides_tools: []
+provides_hooks: []
+provides_middleware: []
+requires_env: []
